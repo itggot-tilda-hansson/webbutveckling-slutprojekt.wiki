@@ -1,3 +1,19 @@
+### Vad har gått bra?
+Är ändå nöjd med slutresultatet på sidan då jag har lagt ner mycket tid på den.
+### Vad skulle jag kunna göra bättre?
+Har verkligen varit dålig att skriva i min utvecklingsdagbok under detta projekt vilket jag nu i efterhand ångrar mig ganska mycket med. Skulle även vilja förbättra bilderna på min sida och min meny så att inte allt typ rör sig då man hovrar över.  
+
+## 19-05-12
+### Vad har jag gjort idag?
+-Idag har jag gjort förligt min sida.
+-Lagt in bilder på både webb och mobil
+-Fixat menyn
+-Enhetsanpassat 
+### Vad har jag haft för problem?
+-Haft problem med men meny på webb versionen då man hovrar över något flyttar sig hela texten vilket den inte ska göra.
+-Enhetsanpassa då jag ibland bara ville ändra på webb men den ändrade på mobil också vilket jag tillslut löste.
+-Bilderna då jag är osäker hur man ska ändra storlek utan att bilderna blir dåliga.  
+
 
 ## 19-05-09   
 ### Vad har jag gjort idag?
