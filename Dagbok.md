@@ -13,6 +13,10 @@ Idag har jag gjort min mobilsida nästan färdigt. Då började jag med min dest
 Börjat med att gjort min layout, meny och text. 
 
 
-### 19-
+## 19-04-04
+
+###Vad har jag gjort idag?
+###Vad har haft för problem?
+###Vad ska jag göra nästa vecka?
 
 Idag har jag valt 
