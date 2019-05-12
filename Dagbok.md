@@ -1,7 +1,7 @@
 ### Vad har gått bra?
 Är ändå nöjd med slutresultatet på sidan då jag har lagt ner mycket tid på den.
 ### Vad skulle jag kunna göra bättre?
-Har verkligen varit dålig att skriva i min utvecklingsdagbok under detta projekt vilket jag nu i efterhand ångrar mig ganska mycket med. Skulle även vilja förbättra bilderna på min sida och min meny så att inte allt typ rör sig då man hovrar över.  
+Har verkligen varit dålig att skriva i min utvecklingsdagbok under detta projekt vilket jag nu i efterhand ångrar ganska mycket. Skulle även vilja förbättra bilderna på min sida och min meny så att inte allt typ rör sig då man hovrar över. 
 
 ## 19-05-12
 ### Vad har jag gjort idag?
