@@ -1,7 +1,3 @@
-### Vad har jag gjort idag?
-### Vad har haft för problem?
-### Vad ska jag göra nästa vecka?
-
 
 ## 19-05-09   
 ### Vad har jag gjort idag?
