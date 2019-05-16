@@ -1,7 +1,11 @@
-* ### Vad har gått bra?
+### Vad har gått bra?
 Är ändå nöjd med slutresultatet på sidan då jag har lagt ner mycket tid på den.
 ### Vad skulle jag kunna göra bättre?
 Har verkligen varit dålig att skriva i min utvecklingsdagbok under detta projekt vilket jag nu i efterhand ångrar ganska mycket. Skulle även vilja förbättra bilderna på min sida och min meny så att inte allt typ rör sig då man hovrar över. 
+
+
+### Ändringar i skisser
+Har gjort lite ändringar i mina skisser under projektets gång. Exempel på detta är att på min mobilsida så är headern inte fixt och på webb så är menyn inte sticky. Har även inga rubriker om vilken sida man är på så som skisserna visar. En annan sak är att menyn på mobil över hela sidan och inte så som skisserna visar där det är mindre och att det blir grått. 
 
 ## 19-05-12
 ### Vad har jag gjort idag?
@@ -70,4 +74,22 @@ Hade problem mad att välja vad jag skulle göra en sida om.
 
 ### Vad ska jag göra nästa vecka?
 Fortsätta med mobilversionen.
+
+### Beskrivning av skisser
+På första sidan på mobilversion finns det en header som är fixt med en meny knapp längst till vänster en logga i mitten som är en länk till hemsidan på varje sida. Längst till höger på header finns det en sök-icon där sökfunktionen finns. 
+
+Under headern finns det en bild som är lika bred som sidan. På bilden finns det en rubrik som beskriver vilken sida som man är på. 
+
+Main delen är bredden mindre än 100% då det är en marinblå bakgrundsfärg på båda sidorna. 
+
+Om man trycker på meny knappen så kommer det en meny upp till vänstersidan med olika kategorier. Resterande av sidan blir lite grå då menyn är uppe och för att komma tillbaka till hemsidan kan man antingen trycka var som helst på den grå ytan eller på meny knappen igen. Om man då trycker på en av kategorierna så kommer man till just den sidan och färgen ändras lite så att man får någon form av feedback. 
+
+Längst ner på på varje sida finns en footer där loggan och kontaktuppgifter står. 
+
+Webbversionen
+På header finns det en logga längst till vänster som även här är en länk till hemsidan på varje sida. Det finns en bakgrundsfärg eller bild med en rubrik på som säger vilken sida man är på. Under header finns det som en nav med olika kategorier. Om man hover över en av rubrikerna så kommer det upp mer kategorier under och om man trycker på till exempel på kategorin history så kommer man till den sidan som den understa bilden visar. 
+
+Om man scrollar längst ner på alla av sidorna så finns det en footer där loggan och kontaktuppgifter finns.     
+                           
+
 
