@@ -9,10 +9,10 @@ Har gjort lite ändringar i mina skisser under projektets gång. Exempel på det
 
 ## 19-05-12
 ### Vad har jag gjort idag?
-* Idag har jag gjort förligt min sida.
+* Idag har jag gjort färdigt min sida.
 * Lagt in bilder på både webb och mobil
-* Fixat menyn
-* Enhetsanpassat 
+* Fixat menyn, för att fixa menyn på webb så har jag använt lite js och position: absolute; overflow: hidden; 
+* Enhetsanpassat, med hjälp av media queries har jag anpassat till en webb version. För att ta bort saker som tillexempel några klasser och listor som bara ska synas på webb sätter jag visibility: hidden; på koden för mobil och på webb sätter jag visibility: visible; så att det syns på rätt enhet. 
 ### Vad har jag haft för problem?
 * Haft problem med men meny på webb versionen då man hovrar över något flyttar sig hela texten vilket den inte ska göra.
 * Enhetsanpassa då jag ibland bara ville ändra på webb men den ändrade på mobil också vilket jag tillslut löste.
@@ -22,7 +22,7 @@ Har gjort lite ändringar i mina skisser under projektets gång. Exempel på det
 ## 19-05-09   
 ### Vad har jag gjort idag?
 * Försökt att göra så att meny på webb fungerar.
-* Js till menyn
+* Js till menyn, Har satt en position: absolute; och left: -2000px; då js inte är aktiv och då man trycker på någon av rubrikerna då blir det left: 0;. Har inte satt någon transition på den. 
 * Horisontella listor. 
 ### Vad har haft för problem?
 Idag har jag bara haft en massa problem med min sida. Idag har jag försökt att fixa min meny på med desktop men har inte lyckats att lösa detta. Det som har varit problem är att min lista inte vill lägga sig horisontell i min box och sen har jag haft problem med att min box där min lista ska ligga i. Har även haft problem med mina ikoner då det inte lägger sig i mitten av boxen längst till varje sida. Sen har jag även haft problem med js med meny för att det går inte att få den att fungera så som jag vill.  
