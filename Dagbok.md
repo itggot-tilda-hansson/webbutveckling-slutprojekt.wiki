@@ -1,4 +1,4 @@
-### Vad har gått bra?
+* ### Vad har gått bra?
 Är ändå nöjd med slutresultatet på sidan då jag har lagt ner mycket tid på den.
 ### Vad skulle jag kunna göra bättre?
 Har verkligen varit dålig att skriva i min utvecklingsdagbok under detta projekt vilket jag nu i efterhand ångrar ganska mycket. Skulle även vilja förbättra bilderna på min sida och min meny så att inte allt typ rör sig då man hovrar över. 
@@ -17,9 +17,9 @@ Har verkligen varit dålig att skriva i min utvecklingsdagbok under detta projek
 
 ## 19-05-09   
 ### Vad har jag gjort idag?
--Försökt att göra så att meny på webb fungerar.
--Js till menyn
--horisontella listor. 
+* Försökt att göra så att meny på webb fungerar.
+* Js till menyn
+* Horisontella listor. 
 ### Vad har haft för problem?
 Idag har jag bara haft en massa problem med min sida. Idag har jag försökt att fixa min meny på med desktop men har inte lyckats att lösa detta. Det som har varit problem är att min lista inte vill lägga sig horisontell i min box och sen har jag haft problem med att min box där min lista ska ligga i. Har även haft problem med mina ikoner då det inte lägger sig i mitten av boxen längst till varje sida. Sen har jag även haft problem med js med meny för att det går inte att få den att fungera så som jag vill.  
 ### Vad ska jag göra nästa gång?
@@ -50,9 +50,9 @@ Försöka lösa problemet med ikonerna och börja med menyn på webb.
 
 ## 19-04-11
 ### Vad har jag gjort idag?
--Min layout
--Menyn på mobilsidan.
--Text
+* Min layout
+* Menyn på mobilsidan.
+* Text
 
 ### Vad har haft för problem?
 -Med min layout och ikoner då det inte la sig där jag ville att det skulle göra.
