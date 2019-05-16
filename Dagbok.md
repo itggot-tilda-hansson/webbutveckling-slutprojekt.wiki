@@ -86,7 +86,8 @@ Om man trycker på meny knappen så kommer det en meny upp till vänstersidan me
 
 Längst ner på på varje sida finns en footer där loggan och kontaktuppgifter står. 
 
-* Webbversionen
+Webbversionen
+
 På header finns det en logga längst till vänster som även här är en länk till hemsidan på varje sida. Det finns en bakgrundsfärg eller bild med en rubrik på som säger vilken sida man är på. Under header finns det som en nav med olika kategorier. Om man hover över en av rubrikerna så kommer det upp mer kategorier under och om man trycker på till exempel på kategorin history så kommer man till den sidan som den understa bilden visar. 
 
 Om man scrollar längst ner på alla av sidorna så finns det en footer där loggan och kontaktuppgifter finns.     
