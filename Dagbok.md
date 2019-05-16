@@ -14,9 +14,9 @@ Har gjort lite ändringar i mina skisser under projektets gång. Exempel på det
 * Fixat menyn
 * Enhetsanpassat 
 ### Vad har jag haft för problem?
--Haft problem med men meny på webb versionen då man hovrar över något flyttar sig hela texten vilket den inte ska göra.
--Enhetsanpassa då jag ibland bara ville ändra på webb men den ändrade på mobil också vilket jag tillslut löste.
--Bilderna då jag är osäker hur man ska ändra storlek utan att bilderna blir dåliga.  
+* Haft problem med men meny på webb versionen då man hovrar över något flyttar sig hela texten vilket den inte ska göra.
+* Enhetsanpassa då jag ibland bara ville ändra på webb men den ändrade på mobil också vilket jag tillslut löste.
+* Bilderna då jag är osäker hur man ska ändra storlek utan att bilderna blir dåliga.  
 
 
 ## 19-05-09   
@@ -32,25 +32,25 @@ Göra färdigt menyn.
 
 ## 19-05-02
 ### Vad har jag gjort idag?
--Har fortsatt med det jag gjorde förra veckan med att enhetsanpassa.
--Lägga in ikoner
+* Har fortsatt med det jag gjorde förra veckan med att enhetsanpassa.
+* Lägga in ikoner
 ### Vad har haft för problem?
--Att få mina ikoner att lägga sig i mitten av en box.
--Att få så att några av ikonerna bara ska synas på webb och inte på mobil. 
+* Att få mina ikoner att lägga sig i mitten av en box.
+* Att få så att några av ikonerna bara ska synas på webb och inte på mobil. 
 ### Vad ska jag göra nästa vecka?
 Försöka lösa problemet med ikonerna och börja med menyn på webb. 
 
 ## 19-04-25
 ### Vad har jag gjort idag?
--Gjort färdigt min meny.
--Hyfsat färdig med mobilversionen.
--Börjat på webbversion.
+* Gjort färdigt min meny.
+* Hyfsat färdig med mobilversionen.
+* Börjat på webbversion.
 
 ### Vad har haft för problem?
--Har haft lite problem med att enhetsanpassa.
+* Har haft lite problem med att enhetsanpassa.
 
 ### Vad ska jag göra nästa vecka?
--Fortsätta med webbversion. 
+* Fortsätta med webbversion. 
 
 ## 19-04-11
 ### Vad har jag gjort idag?
