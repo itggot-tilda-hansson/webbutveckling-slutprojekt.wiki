@@ -9,10 +9,10 @@ Har gjort lite ändringar i mina skisser under projektets gång. Exempel på det
 
 ## 19-05-12
 ### Vad har jag gjort idag?
--Idag har jag gjort förligt min sida.
--Lagt in bilder på både webb och mobil
--Fixat menyn
--Enhetsanpassat 
+* Idag har jag gjort förligt min sida.
+* Lagt in bilder på både webb och mobil
+* Fixat menyn
+* Enhetsanpassat 
 ### Vad har jag haft för problem?
 -Haft problem med men meny på webb versionen då man hovrar över något flyttar sig hela texten vilket den inte ska göra.
 -Enhetsanpassa då jag ibland bara ville ändra på webb men den ändrade på mobil också vilket jag tillslut löste.
